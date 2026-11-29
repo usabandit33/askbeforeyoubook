@@ -86,6 +86,8 @@ Local context and why the hiring decision matters.
 - <a href="https://www.oregon.gov/deq/housing/pages/housing-asb.aspx" target="_blank" rel="noopener noreferrer">Official source title</a>. Published/updated date if available; accessed YYYY-MM-DD.
 ```
 
+> **Policy clarification:** Drafts are standalone consumer education resources. Affiliate links, product recommendations, ASINs, sponsored sections, and monetized blocks are prohibited even if older repository text suggests otherwise.
+
 ## Why this matters
 
 Astro loads `src/content/checklists/` into the live content collection. Files under `drafts/` are not part of the live site, but Cloudflare rebuilds production on every push to `main`. The separate publishing automation also consumes Markdown files in `drafts/`. Keep unfinished work on feature branches and draft PRs, and do not operate that automation during research or review.
