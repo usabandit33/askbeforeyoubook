@@ -93,7 +93,7 @@ If the property is served by another utility, use that provider's own resources.
 
 As an Amazon Associate, Ask Before You Book earns from qualifying purchases at no extra cost to you.
 
-A <a href="https://amzn.to/4zzJZ85" rel="nofollow sponsored" target="_blank">water leak detector and alarm</a> can provide an alert if water reaches a monitored area near a water heater, washing machine, sink, or other vulnerable location. It is a preventive accessory, not a diagnostic instrument for hidden pipes and not a substitute for professional leak detection or repair.
+A <a href="https://amzn.to/4zzJZ85" rel="nofollow sponsored noopener noreferrer" target="_blank">water leak detector and alarm</a> can provide an alert if water reaches a monitored area near a water heater, washing machine, sink, or other vulnerable location. It is a preventive accessory, not a diagnostic instrument for hidden pipes and not a substitute for professional leak detection or repair.
 
 ## Sources
 
