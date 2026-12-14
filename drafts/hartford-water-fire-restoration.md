@@ -55,9 +55,24 @@ If mold is involved, ask whether a separate assessor is required and whether the
 - Confirm who pulls permits and who performs specialty work.
 - Keep contracts, photos, receipts, test results, and certificates in one file.
 
+## Helpful product for monitoring after repairs
+
+After the source of a leak has been repaired and the affected materials have been properly dried and restored, a **water leak detector** can provide an additional alert if a new leak develops near a sink, water heater, washing machine, or other accessible risk point. It does not detect moisture hidden inside walls, confirm that a restoration project is dry, or replace professional inspection and moisture measurements. Ask the restoration contractor to identify practical sensor locations after the work is complete.
+
+[Water leak detector](https://amzn.to/4zzJZ85) — affiliate recommendation for future leak alerts, not a restoration or drying tool.  
+*Affiliate link. Customer never pays the directory.*
+
 ## Sources
 
 - <a href="https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2026-news-releases/consumer-protection-warns-homeowners-planning-remodeling-projects" target="_blank" rel="noopener noreferrer">Connecticut Department of Consumer Protection, Check Before You Wreck</a>. Published May 12, 2026; accessed December 2, 2026.
 - <a href="https://portal.ct.gov/dcp/knowledge-base/articles/consumer-topics/home-improvement/repairing-fire-and-water-damage" target="_blank" rel="noopener noreferrer">Connecticut Department of Consumer Protection, Hiring Professionals to Repair Fire and Water Damage</a>. Updated October 1, 2026; accessed December 2, 2026.
 - <a href="https://www.mass.gov/info-details/file-a-complaint-against-a-home-improvement-contractor" target="_blank" rel="noopener noreferrer">Consumer complaint process example for contractor documentation</a>. Accessed December 2, 2026.
 - <a href="https://portal.ct.gov/dcp/complaint" target="_blank" rel="noopener noreferrer">Connecticut Department of Consumer Protection, File a Complaint</a>. Accessed December 2, 2026.
+
+---
+
+### Recommended product
+
+[Water leak detector](https://amzn.to/4zzJZ85)
+
+*Affiliate link. Customer never pays the directory.*
