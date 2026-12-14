@@ -66,7 +66,7 @@ After the source of a leak has been repaired and the affected materials have bee
 
 - <a href="https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2026-news-releases/consumer-protection-warns-homeowners-planning-remodeling-projects" target="_blank" rel="noopener noreferrer">Connecticut Department of Consumer Protection, Check Before You Wreck</a>. Published May 12, 2026; accessed December 2, 2026.
 - <a href="https://portal.ct.gov/dcp/knowledge-base/articles/consumer-topics/home-improvement/repairing-fire-and-water-damage" target="_blank" rel="noopener noreferrer">Connecticut Department of Consumer Protection, Hiring Professionals to Repair Fire and Water Damage</a>. Updated October 1, 2026; accessed December 2, 2026.
-- <a href="https://www.mass.gov/info-details/file-a-complaint-against-a-home-improvement-contractor" target="_blank" rel="noopener noreferrer">Consumer complaint process example for contractor documentation</a>. Accessed December 2, 2026.
+- <a href="https://portal.ct.gov/dcp/knowledge-base/articles/consumer-topics/home-improvement/what-to-include-in-home-improvement-contract" target="_blank" rel="noopener noreferrer">Connecticut Department of Consumer Protection, What to Include in a Home Improvement Contract</a>. Written contract, registration number, project dates, payment schedule, and cancellation notice requirements. Accessed December 14, 2026.
 - <a href="https://portal.ct.gov/dcp/complaint" target="_blank" rel="noopener noreferrer">Connecticut Department of Consumer Protection, File a Complaint</a>. Accessed December 2, 2026.
 
 ---
