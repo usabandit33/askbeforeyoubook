@@ -59,9 +59,24 @@ Boston’s Recharge Boston program reflects strong citywide interest in EV charg
 - Compare at least two itemized quotes.
 - Do not make the final payment until the system is tested and the paperwork is complete.
 
+## Helpful product for basic electrical awareness
+
+A **non-contact voltage tester** can be a useful general household awareness tool for identifying a possible presence of voltage near accessible outlets or equipment. It is not a commissioning instrument, does not prove that a circuit is de-energized, and cannot verify that an EV charger installation is safe or code-compliant. Never open an electrical panel, charger, receptacle, or wiring enclosure to use it. Have the licensed electrician perform and document all required electrical testing.
+
+[Commercial non-contact voltage tester with audible and visual indicators](https://amzn.to/47qeBNm) — affiliate recommendation for basic awareness only.  
+*Affiliate link. Customer never pays the directory.*
+
 ## Sources
 
 - <a href="https://content.boston.gov/vi/departments/transportation/recharge-boston-electric-vehicle-resources" target="_blank" rel="noopener noreferrer">City of Boston, Recharge Boston</a>. Accessed December 2, 2026.
 - <a href="https://www.boston.gov/sites/default/files/file/2024/09/CB2024-03.pdf" target="_blank" rel="noopener noreferrer">City of Boston, EVSE Installation Guidance</a>. Published 2024; accessed December 2, 2026.
 - <a href="https://www.mass.gov/info-details/file-a-complaint-against-a-home-improvement-contractor" target="_blank" rel="noopener noreferrer">Massachusetts Office of Consumer Affairs, Contractor Complaints</a>. Accessed December 2, 2026.
 - <a href="https://www.mass.gov/info-details/electric-vehicle-rebates" target="_blank" rel="noopener noreferrer">Massachusetts Clean Energy Center, EV Incentives</a>. Accessed December 2, 2026.
+
+---
+
+### Recommended product
+
+[Commercial non-contact voltage tester with audible and visual indicators](https://amzn.to/47qeBNm)
+
+*Affiliate link. Customer never pays the directory.*
