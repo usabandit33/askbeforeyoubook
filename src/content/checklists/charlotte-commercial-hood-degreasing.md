@@ -18,7 +18,7 @@ Charlotte’s growing restaurant scene puts constant wear on commercial kitchen 
 * **Are you experienced with Charlotte / Mecklenburg fire authority expectations?** City of Charlotte and unincorporated Mecklenburg can differ; confirm they know which jurisdiction applies to your address and what documentation local inspectors typically request.
 * **What is the price, after-hours availability, and what is excluded?** Get scope in writing—hood only vs. full system, emergency rates if an inspection is already scheduled, and whether suppression system links, fusible links, or nozzles are outside the cleaning scope (those usually follow a separate inspection and service schedule).
 
-**Helpful product:** [Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap) — for routine drain and FOG care between professional services; confirm any additive against current local wastewater guidance before use. *Affiliate link.*
+**Helpful product:** [Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) — for routine drain and FOG care between professional services; confirm any additive against current local wastewater guidance before use. *Affiliate link.*
 
 ## Staying inspection-ready with commercial exhaust cleaning in Charlotte
 
@@ -30,11 +30,11 @@ Local context that matters: for kitchens inside Charlotte city limits, start wit
 
 A practical compliance package usually includes: a service tag left on the hood, a written report listing sections cleaned (canopy, filters, plenum, ducts, fan), before-and-after photos, notes on any inaccessible sections or missing access panels, and a recommended next service date based on your cooking volume. Store that package where managers and inspectors can find it quickly.
 
-Between professional visits, many operators also manage FOG at the drain and interceptor. A [commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap) can support routine drain care when your wastewater authority allows such products—always confirm current local FOG rules before introducing any additive. *Affiliate link.* It does not replace hood and duct cleaning, pumping, or required records.
+Between professional visits, many operators also manage FOG at the drain and interceptor. A [commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) can support routine drain care when your wastewater authority allows such products—always confirm current local FOG rules before introducing any additive. *Affiliate link.* It does not replace hood and duct cleaning, pumping, or required records.
 
 When you compare bids, ask each company to state in writing whether the price covers the full exhaust path or only the hood face and filters. Incomplete scope is the most common reason a “cleaned” system still fails an accumulation check. Also ask how they handle multi-story duct runs, horizontal sections, and fans that sit far from the cooking line—those are the sections most often skipped when access is difficult.
 
-**Between professional services:** Use a [commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap) only if approved for your jurisdiction and application; it supports drain hygiene but never substitutes for NFPA 96 exhaust cleaning. *Affiliate link.*
+**Between professional services:** Use a [commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) only if approved for your jurisdiction and application; it supports drain hygiene but never substitutes for NFPA 96 exhaust cleaning. *Affiliate link.*
 
 ## What to do if an inspection is already scheduled
 
@@ -50,8 +50,8 @@ If a fire inspection or insurance survey is imminent and the system is overdue, 
 
 ### Recommended product
 
-[Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap)
+[Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/4yT0Nap)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

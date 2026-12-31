@@ -5,6 +5,13 @@ import { satteri } from '@astrojs/markdown-satteri';
 
 const affiliateHosts = new Set(['amzn.to', 'link.amazon']);
 
+function isAffiliate(url) {
+  const host = url.hostname.toLowerCase();
+  if (affiliateHosts.has(host)) return true;
+  return (host === 'www.amazon.com' || host === 'amazon.com') &&
+    url.searchParams.get('tag') === 'askbeforeyoub-20';
+}
+
 const affiliateLinks = {
   name: 'affiliate-links',
   element: {
@@ -12,13 +19,13 @@ const affiliateLinks = {
     visit(node, ctx) {
       const href = node.properties?.href;
       if (typeof href !== 'string') return;
-      let host;
+      let affiliate;
       try {
-        host = new URL(href, 'https://askbeforeyoubook.com').hostname.toLowerCase();
+        affiliate = isAffiliate(new URL(href, 'https://askbeforeyoubook.com'));
       } catch {
         return;
       }
-      if (!affiliateHosts.has(host)) return;
+      if (!affiliate) return;
 
       const existing = node.properties?.rel;
       const rel = Array.isArray(existing)

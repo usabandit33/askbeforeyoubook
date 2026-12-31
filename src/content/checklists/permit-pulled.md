@@ -55,6 +55,6 @@ A reputable contractor should facilitate the inspection with the City and County
 
 ### Recommended homeowner protection
 
-<a href="https://amzn.to/4ipk8tJ" rel="nofollow sponsored" target="_blank">Water-leak alarm for the water-heater area</a>
+<a href="https://amzn.to/4zzJZ85" rel="nofollow sponsored" target="_blank">Water-leak alarm for the water-heater area</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

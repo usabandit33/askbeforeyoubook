@@ -59,6 +59,6 @@ Never hire an uninsured handyman with a pressure washer bought at a big-box stor
 
 ### Recommended homeowner foam application tool
 
-<a href="https://amzn.to/4yT0Nap" rel="nofollow sponsored" target="_blank">Low-pressure garden hose foam cannon and multi-surface wash attachment</a>
+<a href="https://www.amazon.com/s?k=garden+hose+foam+sprayer&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Low-pressure garden hose foam cannon and multi-surface wash attachment</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

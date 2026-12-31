@@ -18,9 +18,9 @@ Mice, rats, and squirrels readily enter Nashville attics through small gaps. The
 * **Are you properly licensed and insured for this work?** For commensal rodents (mice and rats), ask about Tennessee Department of Agriculture pest-control licensing when pesticides are used. For protected wildlife (e.g., squirrels, raccoons), trapping or relocation for hire may require a TWRA Nuisance Wildlife Control Operator (NWCO) permit. Ask about liability coverage for attic and roof work.
 * **What is the written scope and warranty?** Get the list of entry points sealed, materials used, and any follow-up guarantee in writing.
 
-**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) — useful after cleanup when replacing or protecting insulation in treated attic areas. *Affiliate link.*
+**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) — useful after cleanup when replacing or protecting insulation in treated attic areas. *Affiliate link.*
 
-[View product on Amazon →](https://amzn.to/47qeBNm)
+[View product on Amazon →](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
 ## Securing Nashville homes against wildlife infiltration
 
@@ -32,7 +32,7 @@ Specialized attic rodent proofing and exclusion services bridge this gap. By foc
 
 Local context that matters: Metro Nashville–Davidson County property standards require structures to be kept free from insect and rodent infestation and require precautions after extermination to prevent re-infestation (see Metro Code provisions on extermination and ratproofing). Commensal rodent control for hire is regulated under Tennessee Department of Agriculture pest-control rules; work involving protected wildlife species may require a TWRA NWCO credential. Always confirm current licensing and use insured technicians for attic work.
 
-**After exclusion and cleanup:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) can help protect or stage insulation in treated attic areas. *Affiliate link.*
+**After exclusion and cleanup:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) can help protect or stage insulation in treated attic areas. *Affiliate link.*
 
 ## Sources
 
@@ -46,8 +46,8 @@ Local context that matters: Metro Nashville–Davidson County property standards
 
 ### Recommended product
 
-[Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm)
+[Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/47qeBNm)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

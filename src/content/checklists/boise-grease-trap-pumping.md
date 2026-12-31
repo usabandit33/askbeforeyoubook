@@ -22,7 +22,7 @@ For restaurant and food-service owners in the Treasure Valley. Use these questio
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap) (affiliate link, no extra cost to you)
+[Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Staying on top of your grease trap in Boise
 
@@ -38,6 +38,6 @@ Boise’s restaurant scene has grown quickly. Every commercial kitchen sends fat
 
 ### Recommended product
 
-[Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap)
+[Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

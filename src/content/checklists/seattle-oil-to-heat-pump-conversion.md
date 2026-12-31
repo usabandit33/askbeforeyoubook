@@ -69,7 +69,7 @@ Get three bids with the same equipment and scope, verify the installer and rebat
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Smart thermostat for heat pump](https://amzn.to/4zzJZ85) (affiliate link, no extra cost to you)
+[Smart thermostat for heat pump](https://www.amazon.com/s?k=smart+thermostat+for+heat+pump&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Sources
 

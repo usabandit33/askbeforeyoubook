@@ -39,7 +39,7 @@ Get in writing:
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Enzyme drain maintenance treatment](https://amzn.to/4ipk8tJ) (affiliate link, no extra cost to you)
+[Enzyme drain maintenance treatment](https://www.amazon.com/s?k=enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Before you book
 
@@ -54,6 +54,6 @@ Use the matching Pensacola hydro-jetting checklist to compare snaking and jettin
 
 ### Recommended product
 
-[Enzyme drain maintenance treatment](https://amzn.to/4ipk8tJ)
+[Enzyme drain maintenance treatment](https://www.amazon.com/s?k=enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

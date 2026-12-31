@@ -58,6 +58,6 @@ Raccoon feces can carry *Baylisascaris procyonis* (raccoon roundworm), whose mic
 
 ### Recommended attic vapor & moisture protection
 
-<a href="https://amzn.to/47qeBNm" rel="nofollow sponsored" target="_blank">Heavy-duty attic vapor barrier and insulation protection sheeting</a>
+<a href="https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Heavy-duty attic vapor barrier and insulation protection sheeting</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

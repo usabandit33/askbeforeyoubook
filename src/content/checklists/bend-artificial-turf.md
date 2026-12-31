@@ -33,7 +33,7 @@ Ask what the warranty covers (fading, seams, workmanship) and for how long, and 
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Landscape fabric and utility knife set](https://amzn.to/4ipk8tJ) (affiliate link, no extra cost to you)
+[Landscape fabric and utility knife set](https://www.amazon.com/s?k=landscape+fabric+and+utility+knife&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Before you book
 
@@ -48,6 +48,6 @@ Use the matching Bend artificial-turf checklist to compare base prep, product sp
 
 ### Recommended product
 
-[Landscape fabric and utility knife set](https://amzn.to/4ipk8tJ)
+[Landscape fabric and utility knife set](https://www.amazon.com/s?k=landscape+fabric+and+utility+knife&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

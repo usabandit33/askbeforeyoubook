@@ -54,6 +54,6 @@ Because irrigation backflow assemblies sit above ground outside the home, uninsu
 
 ### Recommended valve tagging and identification
 
-<a href="https://amzn.to/47qeBNm" rel="nofollow sponsored" target="_blank">Weatherproof brass valve identification and shut-off label kit</a>
+<a href="https://www.amazon.com/s?k=weatherproof+water+shut-off+valve+identification+tags&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Weatherproof brass valve identification and shut-off label kit</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

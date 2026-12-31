@@ -51,7 +51,7 @@ A sound rebuild contract identifies the plans being followed, the materials stan
 - Keep permits, plans, photos, lien releases, and warranties together.
 - Verify current city, county, and CSLB guidance for your exact property before authorizing demolition or reconstruction.
 
-**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) — Useful during rebuild staging when protecting insulation or materials from weather and dust. *Affiliate link.*
+**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) — Useful during rebuild staging when protecting insulation or materials from weather and dust. *Affiliate link.*
 
 ## Sources
 
@@ -65,8 +65,8 @@ A sound rebuild contract identifies the plans being followed, the materials stan
 
 ### Recommended product
 
-[Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm)
+[Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/47qeBNm)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

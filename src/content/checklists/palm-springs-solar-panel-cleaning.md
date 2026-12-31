@@ -18,7 +18,7 @@ Desert dust, sand and bird droppings can build up on panels. Cleaning is worth d
 * **What is the price and scope in writing?** Per panel or per visit, what is included, and what happens if they find damage.
 * **How will we know it worked?** Check your monitoring app (Enphase, SolarEdge, Tesla) before and after, and compare against similar weather days.
 
-**Helpful gear:** [Soft microfiber cleaning cloths](https://amzn.to/47qeBNm) — soft only; never steel wool or scouring pads. *Affiliate link.*
+**Helpful gear:** [Soft microfiber cleaning cloths](https://www.amazon.com/s?k=soft+microfiber+cleaning+cloths&tag=askbeforeyoub-20) — soft only; never steel wool or scouring pads. *Affiliate link.*
 
 ## Why cleaning matters in the desert
 
@@ -33,6 +33,6 @@ Palm Springs gets abundant sun, and it also gets dust and wind. A film of dust o
 
 ### Recommended product
 
-[Soft microfiber cleaning cloths](https://amzn.to/47qeBNm)
+[Soft microfiber cleaning cloths](https://www.amazon.com/s?k=soft+microfiber+cleaning+cloths&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

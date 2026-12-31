@@ -18,7 +18,7 @@ Rapid suburban expansion into the Treasure Valley foothills has driven mice, squ
 * **Are you properly licensed and insured for this work?** Ask about Idaho State Department of Agriculture (ISDA) pest-control licensing when pesticides are used, and about liability coverage for attic, roof, and crawlspace work. Confirm they are equipped for confined, insulated spaces and that they carry the right credentials for the species involved.
 * **What is the written scope and warranty?** Get the list of entry points sealed, materials used, crawlspace work included, and any follow-up guarantee in writing. Ask how long the warranty lasts and what conditions void it (for example, new openings from remodeling or storm damage).
 
-**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) — useful after cleanup when replacing or protecting insulation in treated attic areas. *Affiliate link.*
+**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) — useful after cleanup when replacing or protecting insulation in treated attic areas. *Affiliate link.*
 
 ## Securing Boise homes against attic and crawlspace wildlife
 
@@ -28,11 +28,11 @@ A common frustration is the trap-only cycle: technicians catch the current anima
 
 Local context that matters: the City of Boise does not provide extermination services and directs residents to licensed professionals for active infestations. Recent local ordinances emphasize reducing attractants and harborage (food, shelter, and access), including securing outdoor garbage, managing fallen fruit, and limiting exposed compost and debris. Central District Health and city guidance stress sealing cracks and gaps, screening vents with durable materials such as metal mesh, and using licensed help when rodents have reached areas that are difficult to clean safely. Always confirm current licensing with the Idaho State Department of Agriculture for pest-control applicators and follow local wildlife rules for protected species. Use licensed, insured technicians for attic and crawlspace work.
 
-After exclusion and cleanup, many homeowners replace or protect insulation in treated areas. [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) can help stage or protect insulation once the space is sealed and sanitized. *Affiliate link.* Follow the product instructions and local energy-code expectations for vapor barriers; the sheeting is a staging and protection aid, not a substitute for proper insulation design.
+After exclusion and cleanup, many homeowners replace or protect insulation in treated areas. [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) can help stage or protect insulation once the space is sealed and sanitized. *Affiliate link.* Follow the product instructions and local energy-code expectations for vapor barriers; the sheeting is a staging and protection aid, not a substitute for proper insulation design.
 
 When you compare companies, ask each one to walk the exterior with you and point out every opening they intend to seal. Request that the written scope list those openings by location (e.g., “gable vent east elevation,” “pipe penetration north roof,” “crawlspace vent west foundation”). Vague scopes make it hard to hold anyone accountable if animals return through a gap that was never closed. Also ask how they handle one-way doors or temporary exits for animals that may still be inside when sealing begins—closing every hole while animals remain can create trapped-animal problems in walls and ceilings.
 
-**After exclusion and cleanup:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) can help protect or stage insulation in treated attic areas. *Affiliate link.* Pair it with a clear plan for how much insulation will be removed, cleaned, or replaced so you are not surprised by extra costs on the day of the job.
+**After exclusion and cleanup:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) can help protect or stage insulation in treated attic areas. *Affiliate link.* Pair it with a clear plan for how much insulation will be removed, cleaned, or replaced so you are not surprised by extra costs on the day of the job.
 
 ## Crawlspace and foundation details that often get skipped
 
@@ -52,8 +52,8 @@ If you have an active infestation in insulation or ductwork, ask about cleanup s
 
 ### Recommended product
 
-[Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm)
+[Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/47qeBNm)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

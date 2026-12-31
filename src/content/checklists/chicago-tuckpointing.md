@@ -46,7 +46,7 @@ Ask for recent local references on similar masonry and for photos of completed j
 - Keep before-and-after photos, invoices, and warranty terms.
 - Verify current Chicago requirements for your exact property and scope.
 
-**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) — Handy for protecting interiors or staging materials when exterior masonry work is under way. *Affiliate link.*
+**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) — Handy for protecting interiors or staging materials when exterior masonry work is under way. *Affiliate link.*
 
 ## Sources
 
@@ -58,8 +58,8 @@ Ask for recent local references on similar masonry and for photos of completed j
 
 ### Recommended product
 
-[Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm)
+[Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/47qeBNm)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

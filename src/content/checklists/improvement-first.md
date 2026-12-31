@@ -50,7 +50,7 @@ Under North Carolina law, septic installers must be certified through the North 
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Waterproof homeowner home-project and septic maintenance organizer](https://amzn.to/4ipk8tJ) (affiliate link, no extra cost to you)
+[Waterproof homeowner home-project and septic maintenance organizer](https://www.amazon.com/s?k=waterproof+home+maintenance+document+organizer&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Sources & Wake County Environmental Regulations
 
@@ -62,6 +62,6 @@ As an Amazon Associate I earn from qualifying purchases.
 
 ### Recommended homeowner maintenance record
 
-<a href="https://amzn.to/4ipk8tJ" rel="nofollow sponsored" target="_blank">Waterproof homeowner home-project and septic maintenance organizer</a>
+<a href="https://www.amazon.com/s?k=waterproof+home+maintenance+document+organizer&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Waterproof homeowner home-project and septic maintenance organizer</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

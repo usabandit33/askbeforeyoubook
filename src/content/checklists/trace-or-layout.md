@@ -59,6 +59,6 @@ Painting over dirt, gravel, or fresh sealcoating results in immediate paint fail
 
 ### Recommended parking lot layout & maintenance tool
 
-<a href="https://amzn.to/4ipk8tJ" rel="nofollow sponsored" target="_blank">Commercial traffic marking paint roller and aerosol striping wand</a>
+<a href="https://www.amazon.com/s?k=traffic+marking+paint+striping+wand+and+roller&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Commercial traffic marking paint roller and aerosol striping wand</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

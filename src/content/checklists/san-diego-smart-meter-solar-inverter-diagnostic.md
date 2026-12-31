@@ -18,7 +18,7 @@ Thousands of San Diego residential solar systems installed during early incentiv
 * **What is included in the diagnostic visit price?** Get trip charge, diagnosis-only vs. repair, parts availability, and any follow-up warranty in writing. Ask whether they leave a written fault report you can use with the manufacturer, the original installer, or SDG&E if a meter accuracy question arises.
 * **Will you leave documentation of codes, photos, and recommended next steps?** Keep records for warranty claims, utility disputes, or future service. Ask for clear photos of status lights, error screens, CT orientation if accessible, and the nameplate data of the inverter or gateway.
 
-**Helpful product:** [Commercial non-contact voltage tester with audible and visual indicators](https://amzn.to/47qeBNm) — useful for basic safety checks around outlets and breakers; never open the inverter or meter yourself. *Affiliate link.*
+**Helpful product:** [Commercial non-contact voltage tester with audible and visual indicators](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20) — useful for basic safety checks around outlets and breakers; never open the inverter or meter yourself. *Affiliate link.*
 
 ## Why San Diego systems need specialized diagnostics
 
@@ -28,13 +28,13 @@ Many solar sales organizations focus on new footprints and multi-family projects
 
 Local context that matters: SDG&E smart meters record bi-directional flow for net energy metering. Comparing the inverter monitoring portal to the utility’s export readings is one of the fastest ways to separate a true production failure from a metering or communication fault. A system that looks healthy in the app but shows weak export on the bill may have a CT polarity or placement issue; a system that is offline in the app but still exporting may have only a communication problem. Always use a licensed electrician for work inside the inverter, AC disconnect, or main panel. Do not open equipment yourself.
 
-Before the visit, note the inverter status light color, any on-screen error codes, and recent production numbers from the monitoring app. Photograph the smart meter face if it cycles through export readings. A [commercial non-contact voltage tester](https://amzn.to/47qeBNm) can help you confirm power is off at accessible outlets and breakers for basic awareness checks—do not open the inverter or service panel yourself. *Affiliate link.*
+Before the visit, note the inverter status light color, any on-screen error codes, and recent production numbers from the monitoring app. Photograph the smart meter face if it cycles through export readings. A [commercial non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=askbeforeyoub-20) can help you confirm power is off at accessible outlets and breakers for basic awareness checks—do not open the inverter or service panel yourself. *Affiliate link.*
 
 When a technician proposes a repair or replacement, ask explicitly whether the work preserves any remaining NEM 2.0 treatment and whether a new interconnection application will be required. Like-for-like inverter swaps on the same capacity and configuration are often treated differently from capacity increases or major redesigns. Get that assessment in writing before authorizing hardware changes.
 
 Also ask how they handle partial failures: one or two dead microinverters on an otherwise healthy array, a string inverter that faults only in heat, or a gateway that loses cellular service after a plan lapse. The right answer is not always “replace everything.” A clear diagnostic report lets you decide whether to claim under a manufacturer warranty, negotiate with the original installer if any labor warranty remains, or pay for targeted repair.
 
-**Safety note before any DIY check:** Use a [commercial non-contact voltage tester with audible and visual indicators](https://amzn.to/47qeBNm) only on accessible outlets and breakers exactly as the manufacturer directs. It does not prove a circuit is de-energized, diagnose an inverter, or make panel work safe. Leave diagnosis and electrical testing to the licensed contractor. *Affiliate link.*
+**Safety note before any DIY check:** Use a [commercial non-contact voltage tester with audible and visual indicators](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20) only on accessible outlets and breakers exactly as the manufacturer directs. It does not prove a circuit is de-energized, diagnose an inverter, or make panel work safe. Leave diagnosis and electrical testing to the licensed contractor. *Affiliate link.*
 
 ## What good documentation looks like
 
@@ -53,8 +53,8 @@ If the utility meter itself is suspected, the path is usually a formal request t
 
 ### Recommended product
 
-[Commercial non-contact voltage tester with audible and visual indicators](https://amzn.to/47qeBNm)
+[Commercial non-contact voltage tester with audible and visual indicators](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/47qeBNm)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

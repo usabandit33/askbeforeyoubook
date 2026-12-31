@@ -4,6 +4,13 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
 const affiliateHosts = new Set(['amzn.to', 'link.amazon']);
+
+function isAffiliate(url) {
+  const host = url.hostname.toLowerCase();
+  if (affiliateHosts.has(host)) return true;
+  return (host === 'www.amazon.com' || host === 'amazon.com') &&
+    url.searchParams.get('tag') === 'askbeforeyoub-20';
+}
 const errors = [];
 let checked = 0;
 
@@ -34,13 +41,13 @@ async function scan(dir) {
         attrs[m[1].toLowerCase()] = decode(m[2] ?? m[3] ?? m[4] ?? '');
       }
       if (!attrs.href) continue;
-      let host;
+      let affiliate;
       try {
-        host = new URL(attrs.href, 'https://askbeforeyoubook.com').hostname.toLowerCase();
+        affiliate = isAffiliate(new URL(attrs.href, 'https://askbeforeyoubook.com'));
       } catch {
         continue;
       }
-      if (!affiliateHosts.has(host)) continue;
+      if (!affiliate) continue;
       checked++;
       const rel = new Set((attrs.rel ?? '').toLowerCase().split(/\s+/));
       if (!rel.has('nofollow') || !rel.has('sponsored')) {

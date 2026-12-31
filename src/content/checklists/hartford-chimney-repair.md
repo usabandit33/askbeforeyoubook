@@ -94,6 +94,6 @@ A safe chimney matters. So does knowing exactly what you are buying. If the cont
 
 As an Amazon Associate, Ask Before You Book earns from qualifying purchases at no extra cost to you.
 
-A working carbon-monoxide alarm is a basic safety check when a chimney, fireplace, or fuel-burning appliance is involved. The existing site product link for a <a href="https://amzn.to/4yT0Nap" rel="nofollow sponsored" target="_blank">commercial photoelectric smoke and carbon monoxide detector multi-pack</a> may help a homeowner verify coverage on floors where sleeping areas and combustion equipment are present. Follow the manufacturer’s placement and maintenance instructions. A detector does not diagnose chimney damage, replace a professional inspection, or make an unsafe appliance safe to use.
+A working carbon-monoxide alarm is a basic safety check when a chimney, fireplace, or fuel-burning appliance is involved. The existing site product link for a <a href="https://www.amazon.com/s?k=photoelectric+smoke+and+carbon+monoxide+detector+multi+pack&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">commercial photoelectric smoke and carbon monoxide detector multi-pack</a> may help a homeowner verify coverage on floors where sleeping areas and combustion equipment are present. Follow the manufacturer’s placement and maintenance instructions. A detector does not diagnose chimney damage, replace a professional inspection, or make an unsafe appliance safe to use.
 
 *Customer never pays the directory.*

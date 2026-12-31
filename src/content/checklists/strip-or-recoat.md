@@ -55,6 +55,6 @@ Slapping mop heads against walls splatters sticky wax and dirty stripper onto vi
 
 ### Recommended floor protection and maintenance
 
-<a href="https://amzn.to/47qeBNm" rel="nofollow sponsored" target="_blank">Commercial microfiber floor finish applicator and flat mop kit</a>
+<a href="https://www.amazon.com/s?k=microfiber+floor+finish+applicator+and+flat+mop+kit&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Commercial microfiber floor finish applicator and flat mop kit</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

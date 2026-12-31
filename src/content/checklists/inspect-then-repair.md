@@ -50,7 +50,7 @@ In Dallas, fire inspection companies must submit completed annual test reports e
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Commercial photoelectric smoke and carbon monoxide detector multi-pack](https://amzn.to/4yT0Nap) (affiliate link, no extra cost to you)
+[Commercial photoelectric smoke and carbon monoxide detector multi-pack](https://www.amazon.com/s?k=photoelectric+smoke+and+carbon+monoxide+detector+multi+pack&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Sources & Texas Fire Marshal Regulations
 
@@ -62,6 +62,6 @@ As an Amazon Associate I earn from qualifying purchases.
 
 ### Recommended emergency smoke and life safety kit
 
-<a href="https://amzn.to/4yT0Nap" rel="nofollow sponsored" target="_blank">Commercial photoelectric smoke and carbon monoxide detector multi-pack</a>
+<a href="https://www.amazon.com/s?k=photoelectric+smoke+and+carbon+monoxide+detector+multi+pack&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Commercial photoelectric smoke and carbon monoxide detector multi-pack</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

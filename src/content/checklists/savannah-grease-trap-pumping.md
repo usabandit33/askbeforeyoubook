@@ -17,7 +17,7 @@ For restaurant and food service owners. Use these questions to compare pumping c
 * **Do you recommend chemical emulsifiers or enzymes?** Check this against city guidance before agreeing.
 * **What is the price per visit and the schedule?** Ask for it in writing, including emergency callout terms.
 
-**Helpful product:** [Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap) — for routine drain care between pump-outs; still confirm against city FOG guidance before using chemicals. *Affiliate link.*
+**Helpful product:** [Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) — for routine drain care between pump-outs; still confirm against city FOG guidance before using chemicals. *Affiliate link.*
 
 ## Staying on top of your grease trap
 
@@ -32,6 +32,6 @@ Every kitchen sends fats, oils and grease down the drain. A trap or interceptor 
 
 ### Recommended product
 
-[Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap)
+[Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

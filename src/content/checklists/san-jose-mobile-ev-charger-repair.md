@@ -18,9 +18,9 @@ Home Level 2 chargers in San Jose and Silicon Valley often develop fault lights,
 * **Will any repair or replacement trigger a permit?** Hardwired Level 2 installs and many circuit changes require an electrical permit through San José Online Permit Center (SJPermits.org). Ask whether the planned work needs a permit or inspection and who will pull it.
 * **What is included in a mobile diagnostic visit?** Get the scope and price in writing—trip charge, diagnosis only vs. repair, parts availability, and any follow-up warranty. Ask for documentation of the fault and the work performed for warranty claims.
 
-**Helpful product:** [Commercial non-contact voltage tester with audible and visual indicators](https://amzn.to/47qeBNm) — useful for basic safety checks around outlets and breakers; never open the charger yourself. *Affiliate link.*
+**Helpful product:** [Commercial non-contact voltage tester with audible and visual indicators](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20) — useful for basic safety checks around outlets and breakers; never open the charger yourself. *Affiliate link.*
 
-[View product on Amazon →](https://amzn.to/47qeBNm)
+[View product on Amazon →](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20)
 
 ## Keeping electric vehicles powered with on-site charger repairs in San Jose
 
@@ -32,7 +32,7 @@ Specialized mobile EV charger troubleshooting services fill this gap. By bringin
 
 Local context that matters: the City of San José requires an electrical permit for Level 2 EV charging station work (see City guidance and SJPermits.org). Work must align with the California Electrical Code (including Article 625 for EVSE continuous load, overcurrent protection, and GFCI where required) and listed equipment standards (e.g., UL 2202). Always use a licensed electrician for internal EVSE work; high-voltage equipment is not a homeowner repair job.
 
-**Before the tech arrives:** A [commercial non-contact voltage tester](https://amzn.to/47qeBNm) can help you confirm power is off at outlets and breakers for basic safety checks—do not open the EVSE yourself. *Affiliate link.*
+**Before the tech arrives:** A [commercial non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=askbeforeyoub-20) can help you confirm power is off at outlets and breakers for basic safety checks—do not open the EVSE yourself. *Affiliate link.*
 
 ## Sources
 
@@ -45,8 +45,8 @@ Local context that matters: the City of San José requires an electrical permit 
 
 ### Recommended product
 
-[Commercial non-contact voltage tester with audible and visual indicators](https://amzn.to/47qeBNm)
+[Commercial non-contact voltage tester with audible and visual indicators](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/47qeBNm)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

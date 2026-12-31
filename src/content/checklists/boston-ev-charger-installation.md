@@ -63,7 +63,7 @@ Boston’s Recharge Boston program reflects strong citywide interest in EV charg
 
 A **non-contact voltage tester** can be a useful general household awareness tool for identifying a possible presence of voltage near accessible outlets or equipment. It is not a commissioning instrument, does not prove that a circuit is de-energized, and cannot verify that an EV charger installation is safe or code-compliant. Never open an electrical panel, charger, receptacle, or wiring enclosure to use it. Have the licensed electrician perform and document all required electrical testing.
 
-[Commercial non-contact voltage tester with audible and visual indicators](https://amzn.to/47qeBNm) — affiliate recommendation for basic awareness only.  
+[Commercial non-contact voltage tester with audible and visual indicators](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20) — affiliate recommendation for basic awareness only.  
 *Affiliate link. Customer never pays the directory.*
 
 ## Sources
@@ -77,6 +77,6 @@ A **non-contact voltage tester** can be a useful general household awareness too
 
 ### Recommended product
 
-[Commercial non-contact voltage tester with audible and visual indicators](https://amzn.to/47qeBNm)
+[Commercial non-contact voltage tester with audible and visual indicators](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

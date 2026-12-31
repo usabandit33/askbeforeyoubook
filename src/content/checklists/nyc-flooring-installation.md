@@ -105,7 +105,7 @@ NYC's licensing and consumer-protection rules are specific to the city. If the p
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Digital moisture meter](https://amzn.to/4zzJZ85) — useful when comparing subfloor moisture readings and room conditions before installation (affiliate link, no extra cost to you).
+[Digital moisture meter](https://www.amazon.com/s?k=digital+moisture+meter&tag=askbeforeyoub-20) — useful when comparing subfloor moisture readings and room conditions before installation (affiliate link, no extra cost to you).
 
 ## Sources
 

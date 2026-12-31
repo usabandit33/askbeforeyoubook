@@ -82,7 +82,7 @@ If the property is outside Detroit, local permit, historic-district, and contrac
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Lead paint and dust test kit / moisture meter](https://amzn.to/4zzJZ85) — useful when checking for moisture around old window openings or sampling suspect paint before work begins (affiliate link, no extra cost to you). It does not replace a professional inspection or lead-safe work practices.
+[Lead paint and dust test kit / moisture meter](https://www.amazon.com/s?k=lead+paint+and+dust+test+kit+and+moisture+meter&tag=askbeforeyoub-20) — useful when checking for moisture around old window openings or sampling suspect paint before work begins (affiliate link, no extra cost to you). It does not replace a professional inspection or lead-safe work practices.
 
 ## Sources
 
