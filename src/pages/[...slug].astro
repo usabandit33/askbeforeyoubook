@@ -74,8 +74,8 @@ const schema = [
       {
         "@type": "ListItem",
         "position": 2,
-        "name": `${entry.data.city} Guides`,
-        "item": `${siteUrl.href}#${entry.data.city.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`
+        "name": "All guides",
+        "item": new URL('/#all-guides', siteUrl).href
       },
       {
         "@type": "ListItem",
@@ -96,7 +96,7 @@ const schema = [
   <nav class="breadcrumbs" aria-label="Breadcrumb">
     <ol>
       <li><a href="/">Home</a></li>
-      <li><span aria-hidden="true">/</span> <a href="/#categories">{entry.data.city}</a></li>
+      <li><span aria-hidden="true">/</span> <a href="/#all-guides">All guides</a></li>
       <li><span aria-hidden="true">/</span> <span class="current" aria-current="page">{entry.data.service}</span></li>
     </ol>
   </nav>

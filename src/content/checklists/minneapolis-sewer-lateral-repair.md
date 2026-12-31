@@ -52,7 +52,7 @@ Request insurance certificates and the identity of any subcontractors for excava
 
 - <a href="https://www.minneapolismn.gov/" target="_blank" rel="noopener noreferrer">City of Minneapolis sewer and private lateral resources</a>. Accessed November 26, 2026.
 - <a href="https://www.minneapolismn.gov/government/departments/public-works/" target="_blank" rel="noopener noreferrer">Minneapolis Public Works permitting and excavation guidance</a>. Accessed November 26, 2026.
-- <a href="https://www.minneapolismn.gov/resident-services/permits-and-licensing/" target="_blank" rel="noopener noreferrer">Minneapolis permits and licensing</a>. Accessed November 26, 2026. The page lists sewer tap, utility, and excavation permit applications.
+- <a href="https://www.minneapolismn.gov/business-services/licenses-permits-inspections/streets-sidewalks-utilities/utility-permits/" target="_blank" rel="noopener noreferrer">Minneapolis utility connections permits</a>. Accessed December 31, 2026. This resource covers sewer, plumbing, and utility permits.
 
 ---
 

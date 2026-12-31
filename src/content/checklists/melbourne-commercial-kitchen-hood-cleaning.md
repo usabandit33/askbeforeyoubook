@@ -93,7 +93,6 @@ Identify the correct NFPA 96 frequency for your cooking volume, verify that the 
 ## Sources
 
 - <a href="https://www.nfpa.org/codes-and-standards/all-codes-and-standards/list-of-codes-and-standards/detail?code=96" target="_blank" rel="noopener noreferrer">NFPA 96, Standard for Ventilation Control and Fire Protection of Commercial Cooking Operations</a>. National standard adopted by reference in the Florida Fire Prevention Code. Accessed November 17, 2026.
-- <a href="https://www.stluciehoodcleaning.com/florida-fire-code-requirements-for-commercial-kitchen-hoods/" target="_blank" rel="noopener noreferrer">Florida Fire Code Requirements for Kitchen Hoods</a>. Summarizes NFPA 96 frequency tiers and bare-metal cleaning expectations under Florida's fire code. Accessed November 17, 2026.
 - <a href="https://www.inspectpoint.com/resources/articles/kitchen-hood-suppression-inspection-requirements" target="_blank" rel="noopener noreferrer">Inspect Point, Kitchen Hood Suppression and Cleaning Requirements</a>. Distinguishes NFPA 96 grease-cleaning schedules from NFPA 17A suppression service. Accessed November 17, 2026.
 - <a href="https://www.ikeca.org/" target="_blank" rel="noopener noreferrer">International Kitchen Exhaust Cleaning Association (IKECA)</a>. Industry association for certified kitchen exhaust cleaning. Accessed November 17, 2026.
 - <a href="https://www.myfloridacfo.com/division/sfm" target="_blank" rel="noopener noreferrer">Florida Division of State Fire Marshal</a>. Statewide fire-prevention authority. Accessed November 17, 2026.

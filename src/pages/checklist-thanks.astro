@@ -1,8 +1,10 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const checklistSlug = Astro.url.searchParams.get('checklist') || '';
-const checklistPath = checklistSlug ? `/${checklistSlug}/` : '/';
+const publishedSlugs = (await getCollection('checklists'))
+  .filter(c => !c.data.draft)
+  .map(c => c.id);
 ---
 
 <BaseLayout
@@ -23,22 +25,27 @@ const checklistPath = checklistSlug ? `/${checklistSlug}/` : '/';
         <li>Open the checklist page and use your browser’s <strong>Print</strong> (or Save as PDF) for an immediate copy.</li>
         <li>Use the questions when you call providers — no provider pays to appear on this site.</li>
       </ul>
-      {checklistSlug && (
-        <p>
-          <a class="btn-back" href={checklistPath}>Back to your checklist</a>
-        </p>
-      )}
-      {!checklistSlug && (
-        <p>
-          <a class="btn-back" href="/">Browse all guides</a>
-        </p>
-      )}
+      <p>
+        <a class="btn-back" id="checklist-back-link" href="/">Browse all guides</a>
+      </p>
     </div>
 
     <p class="note">
       We never sell your information or take money from providers. Checklist subscribers are kept separate from any contractor outreach lists.
     </p>
   </article>
+
+  <script is:inline define:vars={{ publishedSlugs }}>
+    (function () {
+      const link = document.getElementById('checklist-back-link');
+      if (!link) return;
+      const slug = new URLSearchParams(window.location.search).get('checklist');
+      if (slug && publishedSlugs.includes(slug)) {
+        link.setAttribute('href', '/' + encodeURIComponent(slug) + '/');
+        link.textContent = 'Back to your checklist';
+      }
+    })();
+  </script>
 </BaseLayout>
 
 <style>

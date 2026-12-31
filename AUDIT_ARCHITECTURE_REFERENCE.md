@@ -94,7 +94,7 @@ To prevent pages from being classified as low-value "doorway pages" or flagged u
      * **[Service] Checklists in Other Cities:** Cross-links to the same trade in other markets.
      * **Popular Checklists:** Fallback internal links to maintain sitewide crawl distribution.
 2. **Breadcrumbs:**
-   * Every checklist displays breadcrumbs: `Home / [City] / [Service]`.
+   * Every checklist displays breadcrumbs: `Home / All guides / [Service]`.
    * Accompanied by machine-readable `BreadcrumbList` JSON-LD schema.
 3. **Homepage Categorization:**
    * Checklists are indexed into trade-specific clusters (Plumbing & Water Systems; HVAC & Electrical; Foundation & Concrete; Exterior, Roofing & Waste; Specialty & Emergency Services).

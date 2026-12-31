@@ -50,7 +50,7 @@ Choose a Florida-licensed electrical contractor for wiring, breaker, panel, or h
 ## Sources
 
 - [City of Orlando: EV Charging Station Permit Requirements](https://www.orlando.gov/Building-Development/Permits-Inspections/Other/Get-a-Permit-for-an-EV-Charging-Station)
-- [City of Orlando: EV Readiness Guide](https://www.orlando.gov/Our-Government/Departments-Offices/Executive-Offices/CAO/Sustainability-Resilience/Initiatives/Electric-Vehicle-and-Transit-Initiatives/Electric-Vehicle-Readiness-Guide)
+- [City of Orlando: EV Readiness Policy](https://www.orlando.gov/Our-Government/Departments-Offices/Executive-Offices/CAO/Sustainability-Resilience/Initiatives/Electric-Vehicle-and-Transit-Initiatives/Electric-Vehicle-Readiness-Policy). Accessed December 31, 2026.
 - [Florida DBPR: What Requires a License](https://ula.myfloridalicense.com/what-requires-a-license/)
 
 ## Recommended product / tool

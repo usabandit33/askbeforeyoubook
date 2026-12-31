@@ -55,7 +55,7 @@ A sound rebuild contract identifies the plans being followed, the materials stan
 
 ## Sources
 
-- <a href="https://www.cslb.ca.gov/Consumers/Disaster_Help_Center/" target="_blank" rel="noopener noreferrer">California Contractors State License Board, Disaster Help Center</a>. Accessed November 26, 2026.
+- <a href="https://www.cslb.ca.gov/Media_Room/Disaster_Help_Center/" target="_blank" rel="noopener noreferrer">California Contractors State License Board (CSLB) Disaster Help Center</a>. Accessed December 31, 2026.
 - <a href="https://www.cslb.ca.gov/" target="_blank" rel="noopener noreferrer">CSLB license search and consumer resources</a>. Accessed November 26, 2026.
 - <a href="https://www.lacounty.gov/" target="_blank" rel="noopener noreferrer">Los Angeles County rebuild and consumer-protection resources</a>. Accessed November 26, 2026.
 - <a href="https://www.ladbs.org/" target="_blank" rel="noopener noreferrer">Los Angeles Department of Building and Safety permitting resources</a>. Accessed November 26, 2026.

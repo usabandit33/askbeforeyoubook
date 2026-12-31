@@ -71,7 +71,7 @@ Warning signs include:
 
 - <a href="https://www.cambridgema.gov/departments/communitydevelopment/fossilfuelfreeordinance" target="_blank" rel="noopener noreferrer">City of Cambridge, Fossil Fuel Free Ordinance and FAQ</a>. Accessed December 1, 2026.
 - <a href="https://www.masssave.com/en/residential/rebates-offers-services/heating-and-cooling/heat-pumps/air-source-heat-pumps" target="_blank" rel="noopener noreferrer">Mass Save, residential air-source heat-pump rebates and eligibility for 2026 installations</a>. Accessed December 1, 2026.
-- <a href="https://www.masssave.com/en/residential/rebates-offers-services/heating-and-cooling/ground-source-heat-pumps" target="_blank" rel="noopener noreferrer">Mass Save, residential ground-source heat-pump rebates and verification requirements</a>. Accessed December 1, 2026.
+- <a href="https://www.masssave.com/rebates-and-incentives/residential/ground-source-heat-pumps" target="_blank" rel="noopener noreferrer">Mass Save, Ground Source Heat Pumps</a>. Accessed December 31, 2026.
 - <a href="https://www.mass.gov/energy-programs-for-individuals" target="_blank" rel="noopener noreferrer">Massachusetts, energy programs for individuals and incentive lookup</a>. Accessed December 1, 2026.
 
 ---

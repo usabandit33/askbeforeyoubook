@@ -48,7 +48,7 @@ Ask what the warranty covers, what voids it, whether it is transferable, and who
 
 ## Sources
 
-- <a href="https://www.texasattorneygeneral.gov/consumer-protection/home-improvement-and-repair" target="_blank" rel="noopener noreferrer">Texas Attorney General, home improvement and repair consumer guidance</a>. Accessed November 27, 2026.
+- <a href="https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams" target="_blank" rel="noopener noreferrer">Texas Attorney General, How to Avoid Home Improvement Scams</a>. Accessed December 31, 2026.
 - <a href="https://www.houstonpermittingcenter.org/" target="_blank" rel="noopener noreferrer">Houston Permitting Center</a>. Accessed November 27, 2026.
 - <a href="https://www.tdlr.texas.gov/" target="_blank" rel="noopener noreferrer">Texas Department of Licensing and Regulation</a>. Accessed November 27, 2026.
 
