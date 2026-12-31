@@ -56,6 +56,6 @@ If the system has genuinely lost cooling capacity due to low refrigerant:
 
 ### Recommended commercial food safety tool
 
-<a href="https://amzn.to/4yT0Nap" rel="nofollow sponsored" target="_blank">Commercial dual-probe digital thermometer and ultrasonic leak detection kit</a>
+<a href="https://www.amazon.com/s?k=dual+probe+digital+thermometer+and+ultrasonic+leak+detector&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Commercial dual-probe digital thermometer and ultrasonic leak detection kit</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

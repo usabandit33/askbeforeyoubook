@@ -18,7 +18,7 @@ Las Vegas concentrates 24/7 restaurants, casinos, and food-service operations th
 * **What documentation will I receive?** Keep dated service logs of pumping and jetting for health and environmental inspections. Ask for manifests where required and a written note of sections jetted.
 * **What is the price and emergency availability?** Get the scope in writing, including after-hours or emergency rates if drains are already slow or backing up before a weekend rush.
 
-**Helpful product:** [Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap) — for routine drain care between professional pump-outs and jetting; still confirm against local FOG guidance before using chemicals. *Affiliate link.*
+**Helpful product:** [Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) — for routine drain care between professional pump-outs and jetting; still confirm against local FOG guidance before using chemicals. *Affiliate link.*
 
 ## Preventing kitchen floods with commercial hydro-jetting in Las Vegas
 
@@ -28,11 +28,11 @@ Standard plumbing companies frequently avoid greasy commercial waste lines becau
 
 Local context that matters: Clark County and City of Las Vegas wastewater and pretreatment programs expect food-service facilities to maintain interceptors and traps, keep service records, and prevent FOG from entering the collection system. Confirm current interceptor sizing, pumping frequency, and any jetting or additive rules with the authority that serves your address. Pair scheduled pumping with periodic jetting of outlet lines, keep clear logs on site, and treat emergency jetting as a backstop—not the primary maintenance plan.
 
-Between professional visits, some operators use biological treatments in drains. A [commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap) can support routine care when your local program allows it—always verify approval before dosing. *Affiliate link.* It does not replace pumping, jetting, or required records.
+Between professional visits, some operators use biological treatments in drains. A [commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) can support routine care when your local program allows it—always verify approval before dosing. *Affiliate link.* It does not replace pumping, jetting, or required records.
 
 When you compare companies, ask each to state in writing whether the price covers full outlet-line jetting or only the interceptor tank. Incomplete scope is a common reason drains still run slow after a “service” visit. Also ask about response time for true emergencies (active backup during service hours) versus scheduled maintenance windows, and whether they can work around 24/7 kitchen schedules without a full shutdown.
 
-**Between professional services:** Use a [commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap) only if approved for your jurisdiction; it supports drain hygiene but never substitutes for pumping and hydro-jetting. *Affiliate link.*
+**Between professional services:** Use a [commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) only if approved for your jurisdiction; it supports drain hygiene but never substitutes for pumping and hydro-jetting. *Affiliate link.*
 
 ## What good FOG documentation looks like
 
@@ -50,8 +50,8 @@ If you manage multiple outlets (casino food courts, multi-concept buildings), as
 
 ### Recommended product
 
-[Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap)
+[Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/4yT0Nap)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

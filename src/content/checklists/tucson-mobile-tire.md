@@ -42,6 +42,6 @@ Use the matching Tucson mobile-tire checklist to confirm on-site capability, fee
 
 ### Recommended product
 
-[Portable 12V tire inflator](https://link.amazon/B0hxbvEyU)
+[Portable 12V tire inflator](https://www.amazon.com/s?k=portable+12V+tire+inflator&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

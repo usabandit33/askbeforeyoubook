@@ -58,7 +58,7 @@ A vague promise to "clean up when we are done" is not enough for lead-related wo
 
 Boston's rules and Massachusetts lead requirements can change by project type. Verify the current requirements for the exact address and scope before signing.
 
-**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) — Helpful for containing dust and protecting surfaces during renovation cleanup stages. *Affiliate link.*
+**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) — Helpful for containing dust and protecting surfaces during renovation cleanup stages. *Affiliate link.*
 
 ## Sources
 
@@ -72,8 +72,8 @@ Boston's rules and Massachusetts lead requirements can change by project type. V
 
 ### Recommended product
 
-[Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm)
+[Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/47qeBNm)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

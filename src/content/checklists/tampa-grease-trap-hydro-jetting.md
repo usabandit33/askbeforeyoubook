@@ -18,9 +18,9 @@ For restaurant and commercial kitchen operators in Tampa. Standard grease-trap p
 * **What documentation will I receive?** Keep dated service logs, manifests, and pumping/jetting records for health and environmental inspections (retain as required by your sewer utility or FOG program).
 * **What is the price and emergency availability?** Get the scope in writing, including after-hours or emergency rates if drains are already slow or backing up.
 
-**Helpful product:** [Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap) — for routine drain care between professional pump-outs and jetting; still confirm against city FOG guidance and additive approval rules before using chemicals. *Affiliate link.*
+**Helpful product:** [Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) — for routine drain care between professional pump-outs and jetting; still confirm against city FOG guidance and additive approval rules before using chemicals. *Affiliate link.*
 
-[View product on Amazon →](https://amzn.to/4yT0Nap)
+[View product on Amazon →](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20)
 
 ## Preventing kitchen floods with commercial hydro-jetting in Tampa
 
@@ -32,7 +32,7 @@ Specialized commercial hydro-jetting services address this directly. By using hi
 
 Local context that matters: City of Tampa Code Chapter 26, Article VII (Grease Management) requires food service facilities to maintain interceptors and traps, with pumping triggers tied to settled solids and the common 25% rule (when captured grease and solids displace more than about 25% of the device volume, or when solids rise to the outlet invert). Hillsborough County industrial pretreatment rules also emphasize minimum service intervals (commonly every 90 days for professionally serviced devices) and the 25% / depth limits. Pair scheduled pumping with periodic jetting of outlet lines, keep clear service records, and confirm current Tampa Water / Hillsborough County FOG expectations before you sign a contract.
 
-**Between professional services:** A [commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap) can support routine drain care—confirm any additive against current Tampa GMP / Hillsborough FOG rules first. *Affiliate link.*
+**Between professional services:** A [commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) can support routine drain care—confirm any additive against current Tampa GMP / Hillsborough FOG rules first. *Affiliate link.*
 
 ## Sources
 
@@ -45,8 +45,8 @@ Local context that matters: City of Tampa Code Chapter 26, Article VII (Grease M
 
 ### Recommended product
 
-[Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap)
+[Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/4yT0Nap)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

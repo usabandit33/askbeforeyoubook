@@ -99,7 +99,7 @@ Baltimore City is the local focus, but Maryland's lead rental law and accreditat
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Lead paint and dust test kit](https://amzn.to/4zzJZ85) (affiliate link, no extra cost to you)
+[Lead paint and dust test kit](https://www.amazon.com/s?k=lead+paint+and+dust+test+kit&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Sources
 

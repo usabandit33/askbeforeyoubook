@@ -101,6 +101,6 @@ Identify the correct NFPA 96 frequency for your cooking volume, verify that the 
 
 As an Amazon Associate, Ask Before You Book earns from qualifying purchases at no extra cost to you.
 
-Between professional hood cleanings, many operators also manage FOG at the drain and interceptor. A <a href="https://amzn.to/4yT0Nap" rel="nofollow sponsored" target="_blank">commercial biological grease trap enzyme and drain maintenance treatment</a> can support routine drain care when your wastewater authority allows such products—always confirm current local FOG rules before introducing any additive. It does not replace hood and duct cleaning, pumping, or required records.
+Between professional hood cleanings, many operators also manage FOG at the drain and interceptor. A <a href="https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">commercial biological grease trap enzyme and drain maintenance treatment</a> can support routine drain care when your wastewater authority allows such products—always confirm current local FOG rules before introducing any additive. It does not replace hood and duct cleaning, pumping, or required records.
 
 *Customer never pays the directory.*

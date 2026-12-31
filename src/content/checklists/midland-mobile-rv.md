@@ -37,7 +37,7 @@ Ask whether the technicians are certified (RVIA, manufacturer training, or equiv
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Basic RV tool kit and tire pressure gauge](https://amzn.to/4yT0Nap) (affiliate link, no extra cost to you)
+[Basic RV tool kit and tire pressure gauge](https://www.amazon.com/s?k=RV+tool+kit+and+tire+pressure+gauge&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Before you book
 
@@ -52,6 +52,6 @@ Use the matching Midland mobile-RV checklist to compare on-site service versus t
 
 ### Recommended product
 
-[Basic RV tool kit and tire pressure gauge](https://amzn.to/4yT0Nap)
+[Basic RV tool kit and tire pressure gauge](https://www.amazon.com/s?k=RV+tool+kit+and+tire+pressure+gauge&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

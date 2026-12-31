@@ -94,7 +94,7 @@ Houston is the focus of this checklist, but the property may be inside the City 
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Moisture meter and mold test kit](https://amzn.to/4zzJZ85) (affiliate link, no extra cost to you)
+[Moisture meter and mold test kit](https://www.amazon.com/s?k=moisture+meter+and+mold+test+kit&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Sources
 

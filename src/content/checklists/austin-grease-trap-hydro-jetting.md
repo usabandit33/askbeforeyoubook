@@ -18,7 +18,7 @@ For restaurant and commercial kitchen operators in Austin. Standard grease-trap 
 * **What documentation will I receive?** Keep dated service logs of pumping and jetting dates for Austin Public Health and environmental inspections.
 * **What is the price and emergency availability?** Get the scope in writing, including after-hours or emergency rates if drains are already slow or backing up.
 
-**Helpful product:** [Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap) — for routine drain care between professional pump-outs and jetting; still confirm against city FOG guidance before using chemicals. *Affiliate link.*
+**Helpful product:** [Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20) — for routine drain care between professional pump-outs and jetting; still confirm against city FOG guidance before using chemicals. *Affiliate link.*
 
 ## Preventing kitchen floods with commercial hydro-jetting in Austin
 
@@ -38,6 +38,6 @@ Specialized commercial hydro-jetting services address this directly. By using hi
 
 ### Recommended product
 
-[Commercial biological grease trap enzyme and drain maintenance treatment](https://amzn.to/4yT0Nap)
+[Commercial biological grease trap enzyme and drain maintenance treatment](https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

@@ -58,6 +58,6 @@ Working on pool cage roofs is hazardous.
 
 ### Recommended homeowner screen repair tool
 
-<a href="https://amzn.to/4ipk8tJ" rel="nofollow sponsored" target="_blank">Professional screen spline roller tool with ball-bearing steel wheels and spline</a>
+<a href="https://www.amazon.com/s?k=window+screen+spline+roller+tool+and+spline&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Professional screen spline roller tool with ball-bearing steel wheels and spline</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

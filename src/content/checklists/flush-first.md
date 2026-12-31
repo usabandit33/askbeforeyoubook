@@ -50,7 +50,7 @@ Major manufacturers (Rinnai, Navien, Noritz, Rheem) explicitly require routine d
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Tankless water heater descaling flush kit with submersible pump](https://amzn.to/4ipk8tJ) (affiliate link, no extra cost to you)
+[Tankless water heater descaling flush kit with submersible pump](https://www.amazon.com/s?k=tankless+water+heater+descaling+flush+kit+with+pump&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Sources & Houston Water Quality Standards
 
@@ -62,6 +62,6 @@ As an Amazon Associate I earn from qualifying purchases.
 
 ### Recommended homeowner maintenance kit
 
-<a href="https://amzn.to/4ipk8tJ" rel="nofollow sponsored" target="_blank">Tankless water heater descaling flush kit with submersible pump</a>
+<a href="https://www.amazon.com/s?k=tankless+water+heater+descaling+flush+kit+with+pump&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Tankless water heater descaling flush kit with submersible pump</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

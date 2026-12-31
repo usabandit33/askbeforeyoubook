@@ -56,6 +56,6 @@ Atlanta’s tree canopy means squirrels, chipmunks, and birds frequently nest in
 
 ### Recommended homeowner cleaning kit
 
-<a href="https://amzn.to/4ipk8tJ" rel="nofollow sponsored" target="_blank">Dryer vent cleaning brush kit with flexible drill attachment rods</a>
+<a href="https://www.amazon.com/s?k=dryer+vent+cleaning+brush+kit+flexible+drill+rods&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Dryer vent cleaning brush kit with flexible drill attachment rods</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

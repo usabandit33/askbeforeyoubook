@@ -37,7 +37,7 @@ Confirm how many days the job is expected to take, who handles debris disposal, 
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[N95 respirator and painter’s drop cloths](https://amzn.to/47qeBNm) (affiliate link, no extra cost to you)
+[N95 respirator and painter’s drop cloths](https://www.amazon.com/s?k=N95+respirator+and+painters+drop+cloths&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Before you book
 
@@ -52,6 +52,6 @@ Use the matching Boise popcorn-ceiling checklist to decide on testing and remova
 
 ### Recommended product
 
-[N95 respirator and painter’s drop cloths](https://amzn.to/47qeBNm)
+[N95 respirator and painter’s drop cloths](https://www.amazon.com/s?k=N95+respirator+and+painters+drop+cloths&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

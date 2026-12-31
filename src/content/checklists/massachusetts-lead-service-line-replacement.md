@@ -83,7 +83,7 @@ Start with the water supplier's written inventory and ownership information. Com
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Lead test kit for water](https://amzn.to/4ssPUK5) (affiliate link, no extra cost to you)
+[Lead test kit for water](https://www.amazon.com/s?k=drinking+water+lead+test+kit&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Sources
 

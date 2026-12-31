@@ -22,7 +22,7 @@ Modern vehicles use windshield-mounted cameras for lane keep, automatic emergenc
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Fireproof and waterproof expanding legal document and estate organizer](https://amzn.to/4ipk8tJ) (affiliate link, no extra cost to you)
+[Fireproof and waterproof expanding legal document and estate organizer](https://www.amazon.com/s?k=fireproof+waterproof+legal+document+organizer&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Why calibration matters after a Charlotte windshield replacement
 
@@ -39,6 +39,6 @@ A rock chip or crack on I-77, I-85, or I-485 often means a full windshield repla
 
 ### Recommended product
 
-[Fireproof and waterproof expanding legal document and estate organizer](https://amzn.to/4ipk8tJ)
+[Fireproof and waterproof expanding legal document and estate organizer](https://www.amazon.com/s?k=fireproof+waterproof+legal+document+organizer&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

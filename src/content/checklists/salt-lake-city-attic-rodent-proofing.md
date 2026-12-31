@@ -18,7 +18,7 @@ Rapid suburban development along the Wasatch Front pushes mice and voles into re
 * **Are you properly licensed and insured for this work?** Ask about Utah Department of Agriculture and Food (UDAF) pest-control licensing when pesticides are used, and about liability coverage for attic and roof work. Confirm they are equipped for confined, insulated spaces.
 * **What is the written scope and warranty?** Get the list of entry points sealed, materials used, and any follow-up guarantee in writing. Ask what conditions void the warranty (new openings from remodeling, storm damage, or homeowner alterations).
 
-**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) — useful after cleanup when replacing or protecting insulation in treated attic areas. *Affiliate link.*
+**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) — useful after cleanup when replacing or protecting insulation in treated attic areas. *Affiliate link.*
 
 ## Securing Salt Lake City homes against attic wildlife
 
@@ -28,11 +28,11 @@ The trap-only cycle frustrates many homeowners: technicians catch the current an
 
 Local context that matters: Utah regulates commercial pest control through the Department of Agriculture and Food. Confirm that any company applying pesticides holds the appropriate UDAF credentials, and ask about insurance for attic and roof work. Local building and health guidance consistently emphasizes sealing openings and removing access and harborage—not relying on traps alone. Use licensed, insured technicians for attic work; do not walk on or disturb contaminated insulation without proper protection.
 
-After exclusion and cleanup, many homeowners replace or protect insulation. [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) can help stage or protect insulation once the space is sealed and sanitized. *Affiliate link.* Follow product instructions and local energy expectations for vapor barriers; the sheeting is a staging aid, not a full insulation redesign.
+After exclusion and cleanup, many homeowners replace or protect insulation. [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) can help stage or protect insulation once the space is sealed and sanitized. *Affiliate link.* Follow product instructions and local energy expectations for vapor barriers; the sheeting is a staging aid, not a full insulation redesign.
 
 When you compare companies, ask each to walk the exterior with you and point out every opening they intend to seal. Request that the written scope list those openings by location. Vague scopes make it hard to hold anyone accountable if animals return through a gap that was never closed. Also ask how they handle animals still inside when sealing begins—one-way doors or timed exit strategies matter so animals are not trapped in walls.
 
-**After exclusion and cleanup:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) can help protect or stage insulation in treated attic areas. *Affiliate link.* Pair it with a clear plan for how much insulation will be removed, cleaned, or replaced.
+**After exclusion and cleanup:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) can help protect or stage insulation in treated attic areas. *Affiliate link.* Pair it with a clear plan for how much insulation will be removed, cleaned, or replaced.
 
 ## Seasonal timing along the Wasatch Front
 
@@ -52,8 +52,8 @@ Ask whether the company offers a follow-up visit after the first cold snap or af
 
 ### Recommended product
 
-[Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm)
+[Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/47qeBNm)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

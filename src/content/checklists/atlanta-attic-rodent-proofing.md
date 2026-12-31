@@ -18,7 +18,7 @@ Mice, rats, and squirrels readily enter Atlanta attics through small gaps. Tradi
 * **Are you insured for attic and roof work?** Ask about liability coverage and whether they work in confined, insulated spaces.
 * **What is the written scope and warranty?** Get the list of entry points sealed, materials used, and any follow-up guarantee in writing.
 
-**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) — useful after cleanup when replacing or protecting insulation in treated attic areas. *Affiliate link.*
+**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) — useful after cleanup when replacing or protecting insulation in treated attic areas. *Affiliate link.*
 
 ## Securing Atlanta homes against wildlife infiltration
 
@@ -38,6 +38,6 @@ Specialized attic rodent proofing and exclusion services bridge this gap. By foc
 
 ### Recommended product
 
-[Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm)
+[Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

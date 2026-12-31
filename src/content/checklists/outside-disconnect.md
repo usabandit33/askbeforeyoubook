@@ -58,6 +58,6 @@ In Minnesota, electrical work is strictly regulated by the state, not local muni
 
 ### Recommended homeowner electrical safety tool
 
-<a href="https://amzn.to/47qeBNm" rel="nofollow sponsored" target="_blank">Commercial non-contact voltage tester with audible and visual indicators</a>
+<a href="https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Commercial non-contact voltage tester with audible and visual indicators</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

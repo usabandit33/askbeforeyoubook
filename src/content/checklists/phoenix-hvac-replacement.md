@@ -99,7 +99,7 @@ Verify current Phoenix permit requirements and Arizona ROC rules before signing.
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Smart thermostat for HVAC](https://amzn.to/4zzJZ85) (affiliate link, no extra cost to you)
+[Smart thermostat for HVAC](https://www.amazon.com/s?k=smart+thermostat+for+HVAC&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Sources
 

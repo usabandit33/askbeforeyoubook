@@ -58,6 +58,6 @@ Before releasing payment, verify that the contractor provides an itemized report
 
 ### Recommended homeowner septic maintenance
 
-<a href="https://amzn.to/4yT0Nap" rel="nofollow sponsored" target="_blank">Natural enzyme & bacteria septic tank treatment pods</a>
+<a href="https://www.amazon.com/s?k=enzyme+bacteria+septic+tank+treatment+pods&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Natural enzyme & bacteria septic tank treatment pods</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

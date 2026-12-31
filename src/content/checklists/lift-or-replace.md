@@ -55,6 +55,6 @@ The City of Columbus Department of Public Service requires property owners to ma
 
 ### Recommended concrete protection
 
-<a href="https://amzn.to/47qeBNm" rel="nofollow sponsored" target="_blank">Commercial-grade flexible concrete crack and joint sealant</a>
+<a href="https://www.amazon.com/s?k=flexible+concrete+crack+and+joint+sealant&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Commercial-grade flexible concrete crack and joint sealant</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

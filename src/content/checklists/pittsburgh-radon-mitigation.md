@@ -80,7 +80,7 @@ Pittsburgh is only the local example here. Allegheny County includes many munici
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Short-term radon test kit](https://amzn.to/4ssPUK5) (affiliate link, no extra cost to you)
+[Short-term radon test kit](https://www.amazon.com/s?k=short+term+radon+test+kit&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Sources
 

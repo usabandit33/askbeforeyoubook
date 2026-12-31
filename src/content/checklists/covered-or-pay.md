@@ -61,6 +61,6 @@ Medical appointments—especially chemotherapy, dialysis, and surgical consultat
 
 ### Recommended medical record folder for transport
 
-<a href="https://amzn.to/47qeBNm" rel="nofollow sponsored" target="_blank">Waterproof zippered medical appointment and document organizer</a>
+<a href="https://www.amazon.com/s?k=waterproof+zippered+medical+document+organizer&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Waterproof zippered medical appointment and document organizer</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

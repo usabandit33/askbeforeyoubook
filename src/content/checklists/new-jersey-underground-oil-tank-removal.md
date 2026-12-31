@@ -91,7 +91,7 @@ Verify current Newark, county, and New Jersey Department of Environmental Protec
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Moisture meter for soil and leak detection](https://amzn.to/4zzJZ85) (affiliate link, no extra cost to you)
+[Moisture meter for soil and leak detection](https://www.amazon.com/s?k=soil+moisture+meter+and+water+leak+detector&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Sources
 

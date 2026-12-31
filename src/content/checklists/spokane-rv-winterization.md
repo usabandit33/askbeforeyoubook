@@ -31,7 +31,7 @@ Get an itemized quote and ask whether the price covers the full freshwater syste
 
 As an Amazon Associate I earn from qualifying purchases.
 
-[Basic RV tool kit and tire pressure gauge](https://link.amazon/B0aOcb0OB) (affiliate link, no extra cost to you)
+[Basic RV tool kit and tire pressure gauge](https://www.amazon.com/s?k=RV+tool+kit+and+tire+pressure+gauge&tag=askbeforeyoub-20) (affiliate link, no extra cost to you)
 
 ## Before you book
 
@@ -46,6 +46,6 @@ Use the matching Spokane RV-winterization checklist to lock in included steps, m
 
 ### Recommended product
 
-[Basic RV tool kit and tire pressure gauge](https://link.amazon/B0aOcb0OB)
+[Basic RV tool kit and tire pressure gauge](https://www.amazon.com/s?k=RV+tool+kit+and+tire+pressure+gauge&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

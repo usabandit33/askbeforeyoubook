@@ -56,6 +56,6 @@ In Texas, grease trap haulers must be registered with the Texas Commission on En
 
 ### Recommended commercial grease trap maintenance
 
-<a href="https://amzn.to/4yT0Nap" rel="nofollow sponsored" target="_blank">Commercial biological grease trap enzyme and drain maintenance treatment</a>
+<a href="https://www.amazon.com/s?k=commercial+grease+trap+enzyme+drain+maintenance+treatment&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Commercial biological grease trap enzyme and drain maintenance treatment</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

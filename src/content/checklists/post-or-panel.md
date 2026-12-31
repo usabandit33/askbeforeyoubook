@@ -59,6 +59,6 @@ Property line disputes between neighbors are common during fence replacements.
 
 ### Recommended post alignment tool
 
-<a href="https://amzn.to/4yT0Nap" rel="nofollow sponsored" target="_blank">Two-way magnetic post level for vertical fence post alignment</a>
+<a href="https://www.amazon.com/s?k=magnetic+post+level+fence&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Two-way magnetic post level for vertical fence post alignment</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

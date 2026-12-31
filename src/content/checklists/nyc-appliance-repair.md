@@ -53,6 +53,6 @@ Before spending $600 to replace a compressor or transmission on a washer or refr
 
 ### Recommended diagnostic tool for homeowners
 
-<a href="https://amzn.to/4yT0Nap" rel="nofollow sponsored" target="_blank">Digital appliance thermometer and level for refrigerator & washer leveling</a>
+<a href="https://www.amazon.com/s?k=digital+refrigerator+thermometer+and+appliance+leveling+tool&amp;tag=askbeforeyoub-20" rel="nofollow sponsored" target="_blank">Digital appliance thermometer and level for refrigerator & washer leveling</a>
 
 *Disclosure: As an Amazon Associate, Ask Before You Book earns from qualifying purchases through affiliate links at no extra cost to you. Customer never pays the directory.*

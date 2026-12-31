@@ -51,7 +51,7 @@ Portland recommends getting at least three different bids. Compare the plans and
 - Keep plans, permit records, inspection approval, invoices, and warranty documents together.
 - Verify current requirements for your exact address because local rules and site conditions can differ.
 
-**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm) — Useful when protecting crawlspace or interior areas during retrofit access and cleanup. *Affiliate link.*
+**Helpful product:** [Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20) — Useful when protecting crawlspace or interior areas during retrofit access and cleanup. *Affiliate link.*
 
 ## Sources
 
@@ -64,8 +64,8 @@ Portland recommends getting at least three different bids. Compare the plans and
 
 ### Recommended product
 
-[Heavy-duty attic vapor barrier and insulation protection sheeting](https://amzn.to/47qeBNm)
+[Heavy-duty attic vapor barrier and insulation protection sheeting](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
-[Shop this product on Amazon →](https://amzn.to/47qeBNm)
+[Shop this product on Amazon →](https://www.amazon.com/s?k=heavy+duty+attic+vapor+barrier&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*

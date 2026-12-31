@@ -18,7 +18,7 @@ Home Level 2 chargers can develop fault lights, thermal issues, or communication
 * **What is included in a mobile diagnostic visit?** Get the scope and price in writing—trip charge, diagnosis only vs. repair, parts availability, and any follow-up warranty.
 * **Will you leave documentation of the fault and the work performed?** Keep records for warranty claims or future service.
 
-**Helpful product:** [Commercial non-contact voltage tester with audible and visual indicators](https://amzn.to/47qeBNm) — useful for basic safety checks around outlets and breakers; never open the charger yourself. *Affiliate link.*
+**Helpful product:** [Commercial non-contact voltage tester with audible and visual indicators](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20) — useful for basic safety checks around outlets and breakers; never open the charger yourself. *Affiliate link.*
 
 ## Keeping electric vehicles powered with on-site charger repairs in Denver
 
@@ -38,6 +38,6 @@ Specialized mobile EV charger troubleshooting services fill this gap. By bringin
 
 ### Recommended product
 
-[Commercial non-contact voltage tester with audible and visual indicators](https://amzn.to/47qeBNm)
+[Commercial non-contact voltage tester with audible and visual indicators](https://www.amazon.com/s?k=non-contact+voltage+tester+audible+visual+indicators&tag=askbeforeyoub-20)
 
 *Affiliate link. Customer never pays the directory.*
