@@ -72,7 +72,7 @@ A softener needs a compliant drain connection and an air gap or other required p
 ## Sources
 
 - <a href="https://www.lvvwd.com/" target="_blank" rel="noopener noreferrer">Las Vegas Valley Water District water quality and hardness information</a>. Accessed November 28, 2026.
-- <a href="https://www.clarkcountynv.gov/government/departments/building_development/" target="_blank" rel="noopener noreferrer">Clark County Building Department permitting resources</a>. Accessed November 28, 2026.
+- <a href="https://www.clarkcountynv.gov/government/departments/building___fire_prevention/plan_submittal/do-i-need-a-permit" target="_blank" rel="noopener noreferrer">Clark County Building Department, Do I Need a Permit?</a>. Accessed December 31, 2026.
 - <a href="https://www.lasvegasnevada.gov/" target="_blank" rel="noopener noreferrer">City of Las Vegas permitting and consumer resources</a>. Accessed November 28, 2026.
 
 ---

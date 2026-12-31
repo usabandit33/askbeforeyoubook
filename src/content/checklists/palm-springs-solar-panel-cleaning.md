@@ -26,9 +26,7 @@ Palm Springs gets abundant sun, and it also gets dust and wind. A film of dust o
 
 ## Sources
 
-- [NerdWallet — Solar panel cleaning](https://www.nerdwallet.com/article/finance/solar-panel-cleaning)
-- [Midsummer Energy — Solar panel cleaning guide](https://www.midsummerenergy.co.uk/blog/how-to-clean-solar-panels/)
-- [Aurora Solar — Best practices for solar panel cleaning](https://aurorasolar.com/blog/solar-panel-cleaning/)
+- [Aurora Solar — Step-by-step guide to cleaning solar panels](https://www.aurorasolar.com/home-solar/blog/solar-101/solar-panel-cleaning-guide). Accessed December 31, 2026.
 - Your panel manufacturer’s and installer’s cleaning documentation (preferred over third-party summaries)
 
 ---

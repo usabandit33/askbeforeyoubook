@@ -54,11 +54,7 @@ Consult these guides before working on related tasks:
 
 ## Local operator data
 
-Public checklist pages no longer list companies. The previous "Local companies to ask" blocks are archived (not rendered) at:
-
-`src/data/local-operators-archive.json`
-
-keyed by checklist slug. Keep this file for internal research only.
+Public checklist pages no longer list companies. The previous "Local companies to ask" blocks have been removed. There is no local operator archive file in this repository.
 
 ## Contractor submission form
 
@@ -82,10 +78,10 @@ The first time a form is submitted to a new address, FormSubmit sends a one-time
 
 For complete documentation on site architecture, Cloudflare Pages deployment, Google SEO and indexing guidelines, affiliate link compliance (`rel="nofollow sponsored"`), and content depth requirements, see:
 
-[`AUDIT_ARCHITECTURE_REFERENCE.md`](file:///c:/Users/User/askbeforeyoubook/AUDIT_ARCHITECTURE_REFERENCE.md)
+[`AUDIT_ARCHITECTURE_REFERENCE.md`](./AUDIT_ARCHITECTURE_REFERENCE.md)
 
 Key rules summary:
-1. **Cloudflare Deployment:** Node 22 pinned in `.node-version` and `.nvmrc`. `engines.node` `>=20.0.0`.
+1. **Cloudflare Deployment:** Node 22 pinned in `.node-version` and `.nvmrc`. `engines.node` `>=22.22.0`.
 2. **Canonical URLs:** Always compute deterministically via `new URL(Astro.url.pathname, Astro.site).href`. Trailing slash is set to `always`.
 3. **Robots & Sitemap:** `public/robots.txt` points directly to `sitemap-index.xml`.
 4. **Affiliate Links:** Must include `rel="nofollow sponsored"`. Global footer must maintain the FTC/Amazon Associates disclosure.

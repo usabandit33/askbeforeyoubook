@@ -184,7 +184,7 @@ const categories = [
           class="search-input"
           type="search"
           name="location"
-          placeholder="Enter your city or ZIP code"
+          placeholder="Enter your city"
           autocomplete="off"
           enterkeyhint="search"
         />
@@ -229,6 +229,22 @@ const categories = [
       })}
     </div>
   </section>
+
+  {categories.map(cat => {
+    const categoryChecklists = checklists.filter(c => cat.match.some(m => c.data.service.toLowerCase().includes(m)));
+    return (
+      <section class="category-section" id={`category-${cat.id}`} aria-labelledby={`category-${cat.id}-heading`}>
+        <h2 class="category-heading" id={`category-${cat.id}-heading`}>{cat.title}</h2>
+        <ul class="checklist-list">
+          {categoryChecklists.map(c => (
+            <li>
+              <a href={`/${c.id}/`}>{c.data.title}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    );
+  })}
 
   <section class="ai-help home-ai" aria-label="Ask an AI">
     <p>Need help with your question? Ask an AI:</p>

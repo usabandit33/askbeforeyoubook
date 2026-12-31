@@ -107,6 +107,6 @@ As an Amazon Associate I earn from qualifying purchases.
 - <a href="https://roc.az.gov/license-classifications" target="_blank" rel="noopener noreferrer">Arizona Registrar of Contractors, License Classifications</a> (accessed November 18, 2026).
 - <a href="https://roc.az.gov/news/contracting-arizona-heres-what-you-need-know" target="_blank" rel="noopener noreferrer">Arizona ROC, Contractor licensing and homeowner protections</a> (accessed November 18, 2026).
 - <a href="https://www.phoenix.gov/administration/departments/pdd" target="_blank" rel="noopener noreferrer">City of Phoenix Planning and Development</a> (accessed November 18, 2026).
-- <a href="https://www.energy.gov/energysaver/central-air-conditioning" target="_blank" rel="noopener noreferrer">U.S. Department of Energy, Central Air Conditioning</a> (accessed November 18, 2026).
+- <a href="https://www.energy.gov/home-cooling" target="_blank" rel="noopener noreferrer">U.S. Department of Energy, Home Cooling</a> (accessed December 31, 2026).
 
 *Customer never pays the directory.*

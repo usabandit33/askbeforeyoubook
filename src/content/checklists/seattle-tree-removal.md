@@ -88,7 +88,7 @@ As an Amazon Associate I earn from qualifying purchases.
 
 ## Sources
 
-- <a href="https://seattle.gov/trees/regulations" target="_blank" rel="noopener noreferrer">City of Seattle, Tree Regulations</a>. Current overview of private-property and street-tree rules, permits, and registry requirements. Accessed November 24, 2026.
+- <a href="https://seattle.gov/trees/our-urban-forest/tree-rules" target="_blank" rel="noopener noreferrer">City of Seattle, Tree Rules</a>. Current overview of private-property and street-tree rules, permits, and registry requirements. Accessed December 31, 2026.
 - <a href="https://www.adc.seattle.gov/trees/management/tree-rules/tree-service-provider-directory" target="_blank" rel="noopener noreferrer">City of Seattle, Tree Service Provider Directory</a>. Current provider-registration directory and limits of what registration means. Accessed November 24, 2026.
 - <a href="https://seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/trees-and-codes" target="_blank" rel="noopener noreferrer">Seattle Department of Construction and Inspections, Trees & Codes</a>. Current registration, notice, and enforcement guidance. Accessed November 24, 2026.
 - <a href="https://seattle.gov/trees/management/tree-rules/illegal-cutting" target="_blank" rel="noopener noreferrer">City of Seattle, Illegal Cutting</a>. Current enforcement and permit guidance for private and public trees. Accessed November 24, 2026.
